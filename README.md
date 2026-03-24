@@ -1,7 +1,5 @@
 # 🚶‍♂️ Real-Time Human Detection & Tracking with YOLOv8 and DeepSORT
-Bu proje, YOLOv8 nesne tespit algoritması ve DeepSORT (Simple Online and Realtime Tracking) algoritmasını 
-kullanarak videolardaki insanları yüksek doğrulukla tespit eder ve her bir kişiye benzersiz bir ID atayarak 
-takip eder. Güvenlik sistemleri, müşteri analitiği ve otonom sistemler için temel bir yapı sunar.
+Bu proje, YOLOv8 nesne tespit algoritması ve DeepSORT (Simple Online and Realtime Tracking) algoritmasını kullanarak videolardaki insanları yüksek doğrulukla tespit eder ve her bir kişiye benzersiz bir ID atayarak takip eder. Güvenlik sistemleri, müşteri analitiği ve otonom sistemler için temel bir yapı sunar.
 
 # 🚀 Özellikler
 Hızlı Tespit: Ultralytics YOLOv8 (Nano) modeli ile optimize edilmiş performans.
@@ -14,12 +12,15 @@ Canlı Sayaç: Ekranın sol üst köşesinde anlık olarak takip edilen toplam i
 
 # 🛠️ Kurulum
 1. Depoyu Klonlayın
-Bash
+
 git clone https://github.com/serkansvmz/Human-Detection-and-Tracking.git
+
 cd human-detection-tracking
+
 2. Gerekli Kütüphaneleri Yükleyin
-Bash
+
 pip install -r requirements.txt
+
 (Eğer requirements.txt oluşturmadıysanız: pip install ultralytics opencv-python deep-sort-realtime)
 
 # 💻 Kullanım
@@ -29,20 +30,27 @@ main.py dosyasındaki input_video yolunun doğru olduğundan emin olun.
 
 Uygulamayı çalıştırın:
 
-Bash
 python main.py
+
 Çıkış: ESC tuşuna basarak işlemi sonlandırabilirsiniz.
 
 Sonuç: İşlenmiş video output/output_tracked.avi yoluna kaydedilecektir.
 
 # 📊 Proje Yapısı
 Plaintext
+
 human-detection-tracking/
+
 ├── main.py             # Ana uygulama ve görüntü işleme döngüsü
+
 ├── test_videos/        # Giriş video dosyaları (Gitmeyecek)
+
 ├── output/             # İşlenmiş çıktı videoları (Gitmeyecek)
+
 ├── yolov8n.pt          # YOLOv8 model ağırlıkları (Otomatik iner)
+
 ├── requirements.txt    # Bağımlılık listesi
+
 └── README.md           # Proje dökümantasyonu
 
 # 🛠️ Kullanılan Teknolojiler
