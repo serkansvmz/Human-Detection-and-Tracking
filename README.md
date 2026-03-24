@@ -29,22 +29,22 @@ Eğer requirements.txt oluşturmadıysanız:
    ```
 
 ## 💻 Kullanım
--Videonuzu test_videos/ klasörüne yerleştirin (Örn: test_video.mp4).
+-**Videonuzu test_videos/ klasörüne yerleştirin** (Örn: test_video.mp4).
 
--main.py dosyasındaki input_video yolunun doğru olduğundan emin olun.
+-**main.py dosyasındaki input_video yolunun doğru olduğundan emin olun.**
 
--Uygulamayı çalıştırın:
+-**Uygulamayı çalıştırın:**
+   ```bash
+   python main.py
+   ```
+-**Çıkış:** ESC tuşuna basarak işlemi sonlandırabilirsiniz.
 
-python main.py
-
--Çıkış: ESC tuşuna basarak işlemi sonlandırabilirsiniz.
-
--Sonuç: İşlenmiş video output/output_tracked.avi yoluna kaydedilecektir.
+-**Sonuç:** İşlenmiş video output/output_tracked.avi yoluna kaydedilecektir.
 
 ## 📊 Proje Yapısı
-Plaintext
+### Plaintext
 
-human-detection-tracking/
+**human-detection-tracking/**
 
 **├── main.py**             # Ana uygulama ve görüntü işleme döngüsü
 
